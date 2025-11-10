@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36602.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingCartDemo", "ShoppingCartDemo.csproj", "{788F66C7-C9C6-4E6C-81AE-F2BCACC58954}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{788F66C7-C9C6-4E6C-81AE-F2BCACC58954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{788F66C7-C9C6-4E6C-81AE-F2BCACC58954}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{788F66C7-C9C6-4E6C-81AE-F2BCACC58954}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{788F66C7-C9C6-4E6C-81AE-F2BCACC58954}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBC1EE45-9B67-4109-8C9D-631056573251}
+	EndGlobalSection
+EndGlobal

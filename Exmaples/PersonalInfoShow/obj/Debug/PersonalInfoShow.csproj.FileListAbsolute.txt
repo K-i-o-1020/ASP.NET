@@ -1,0 +1,148 @@
+E:\AST\作业\1\PersonalInfoShow\obj\Debug\PersonalInfoShow.csproj.AssemblyReference.cache
+E:\AST\作业\1\PersonalInfoShow\obj\Debug\PersonalInfoShow.csproj.CoreCompileInputs.cache
+E:\AST\作业\1\PersonalInfoShow\bin\PersonalInfoShow.dll.config
+E:\AST\作业\1\PersonalInfoShow\bin\PersonalInfoShow.dll
+E:\AST\作业\1\PersonalInfoShow\bin\PersonalInfoShow.pdb
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csc.exe
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csc.exe.config
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csc.rsp
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csi.exe
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csi.exe.config
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\csi.rsp
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.Managed.Core.targets
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.AppContext.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Collections.Immutable.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Console.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Globalization.Calendars.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.IO.Compression.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.IO.FileSystem.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Net.Http.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Net.Sockets.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Reflection.Metadata.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.ValueTuple.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Xml.XmlDocument.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Xml.XPath.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\vbc.exe
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\vbc.exe.config
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\vbc.rsp
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\VBCSCompiler.exe
+E:\AST\作业\1\PersonalInfoShow\bin\roslyn\VBCSCompiler.exe.config
+E:\AST\作业\1\PersonalInfoShow\bin\Antlr3.Runtime.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.ScriptManager.WebForms.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.Web.Infrastructure.dll
+E:\AST\作业\1\PersonalInfoShow\bin\Newtonsoft.Json.dll
+E:\AST\作业\1\PersonalInfoShow\bin\System.Web.Optimization.dll
+E:\AST\作业\1\PersonalInfoShow\bin\WebGrease.dll
+E:\AST\作业\1\PersonalInfoShow\bin\System.Web.Optimization.xml
+E:\AST\作业\1\PersonalInfoShow\bin\Newtonsoft.Json.xml
+E:\AST\作业\1\PersonalInfoShow\bin\Antlr3.Runtime.pdb
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\AST\作业\1\PersonalInfoShow\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\AST\作业\1\PersonalInfoShow\bin\zh-Hans\System.Web.Optimization.resources.dll
+E:\AST\作业\1\PersonalInfoShow\bin\zh-Hans\Microsoft.AspNet.FriendlyUrls.resources.dll
+E:\AST\作业\1\PersonalInfoShow\obj\Debug\Personal.F53A2082.Up2Date
+E:\AST\作业\1\PersonalInfoShow\obj\Debug\PersonalInfoShow.dll
+E:\AST\作业\1\PersonalInfoShow\obj\Debug\PersonalInfoShow.pdb
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\PersonalInfoShow.dll.config
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\PersonalInfoShow.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\PersonalInfoShow.pdb
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csc.exe
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csc.exe.config
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csc.rsp
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csi.exe
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csi.exe.config
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\csi.rsp
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.Managed.Core.targets
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\Microsoft.Win32.Primitives.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.AppContext.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Collections.Immutable.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Console.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Globalization.Calendars.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.IO.Compression.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.IO.Compression.ZipFile.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.IO.FileSystem.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Net.Http.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Net.Sockets.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Reflection.Metadata.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Threading.Tasks.Extensions.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.ValueTuple.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Xml.XmlDocument.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Xml.XPath.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\vbc.exe
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\vbc.exe.config
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\vbc.rsp
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\VBCSCompiler.exe
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\roslyn\VBCSCompiler.exe.config
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Antlr3.Runtime.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.AspNet.FriendlyUrls.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.ScriptManager.MSAjax.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.ScriptManager.WebForms.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.Web.Infrastructure.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Newtonsoft.Json.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\System.Web.Optimization.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\WebGrease.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\System.Web.Optimization.xml
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Newtonsoft.Json.xml
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Antlr3.Runtime.pdb
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.AspNet.FriendlyUrls.xml
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\zh-Hans\System.Web.Optimization.resources.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\bin\zh-Hans\Microsoft.AspNet.FriendlyUrls.resources.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\obj\Debug\PersonalInfoShow.csproj.AssemblyReference.cache
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\obj\Debug\PersonalInfoShow.csproj.CoreCompileInputs.cache
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\obj\Debug\PersonalInfoShow.csproj.CopyComplete
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\obj\Debug\PersonalInfoShow.dll
+F:\大学\大2下学期\Visual Studio\Exmaples\PersonalInfoShow\obj\Debug\PersonalInfoShow.pdb

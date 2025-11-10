@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<Advertisements>
+	<Ad>
+		<ImageUrl>./Image/A.jpg</ImageUrl>
+		<NavigateUrl>https://baike.com/item/c%23/195147?fr=aladdin</NavigateUrl>
+		<AlterNateText>C#</AlterNateText>
+		<Impressions>50</Impressions>
+		<Keyword>C#</Keyword>
+	</Ad>
+	<Ad>
+		<ImageUrl>./Image/B.jpg</ImageUrl>
+		<NavigateUrl>https://biake.com/item/asp.net</NavigateUrl>
+		<AlterNateText>ASP.NET</AlterNateText>
+		<Impressions>50</Impressions>
+		<Keyword>ASP.NET</Keyword>
+	</Ad>
+	<Ad>
+		<ImageUrl>./Image/C.jpg</ImageUrl>
+		<NavigateUrl>https://baike.baidu.com/item/.NET</NavigateUrl>
+		<AlterNateText>ASP.NET</AlterNateText>
+		<Impressions>50</Impressions>
+		<Keyword>.NET</Keyword>
+	</Ad>
+</Advertisements>
